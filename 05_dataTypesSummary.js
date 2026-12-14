@@ -23,16 +23,24 @@ BigInt
 // console.log(id === anotherId);
 
 
+// BigInt DataTypes representation
+const bigNumber = 34525789650n
+console.log(typeof bigNumber)
+
+
 // Reference (Non primitive)
 // Array, Object, Functions
 
+//array
 // const heros = ["shaktiman", "naagraj", "doga"]
 
+//object
 // let myObj ={
 //     name: "manmeet singh",
 //     age : 22,
 // };
 
+//function
 // const myFunction = function(){
 //     console.log("Hello World");
 // };
