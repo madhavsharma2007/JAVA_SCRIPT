@@ -11,16 +11,16 @@
 
  // number => 2 to power 53
  // bigInt
- // string => ""
+ // string => "Madhav sharma"
  // boolean => true/false
- //null {stand all value or type}
+ //null => {stand all value or type}
  //undefined => you declare variable but you not given value
  //symbol => unique
  //object
 
- console.log(typeof age);
- console.log(typeof name);
- console.log(typeof isLoggedIn);
+ console.log(typeof age);//number
+ console.log(typeof name);//string
+ console.log(typeof isLoggedIn);//boolean
  console.log(typeof undefined); //undefined
  console.log(typeof null);//object
 
