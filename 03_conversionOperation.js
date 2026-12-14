@@ -65,3 +65,6 @@ console.log(booleanIsLoggedIn);//yes it worked it shoe answer "true".
  gameCounter++;
  console.log(gameCounter);
 
+ // preffix operators firtly added them show the result. eg +22
+ // suffix operators firstly shows the result then change the result. eg 22+
+
