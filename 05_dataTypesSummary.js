@@ -46,7 +46,7 @@ BigInt
 // };
 
 /*******************************************************/
-// STACK (Primitive) AND HEAP (Non-Primitive) THESE ARE WAY TO PLAY WITH MEMEORY AND HOW MEMORIES ARE WORKING WITH IT:
+// STACK (Primitive) they all comes in stack you can sya it as copy AND HEAP (Non-Primitive) we get the referec we did the changes in the original values THESE ARE WAY TO PLAY WITH MEMEORY AND HOW MEMORIES ARE WORKING WITH IT:
 let myYoutubeName = "HiteshChaudhary";
 let anotherName = myYoutubeName;
 anotherName = "chaiaurcode";
