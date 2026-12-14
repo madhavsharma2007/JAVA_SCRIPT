@@ -24,8 +24,8 @@ BigInt
 
 
 // BigInt DataTypes representation
-const bigNumber = 34525789650n
-console.log(typeof bigNumber)
+// const bigNumber = 34525789650n
+// console.log(typeof bigNumber)
 
 
 // Reference (Non primitive)
@@ -45,11 +45,11 @@ console.log(typeof bigNumber)
 //     console.log("Hello World");
 // };
 
-
-// STACK (Primitive) AND HEAP (Non-Primitive) THESE ARE WAY TO PLAY WITH MEMEORY :
+/*******************************************************/
+// STACK (Primitive) AND HEAP (Non-Primitive) THESE ARE WAY TO PLAY WITH MEMEORY AND HOW MEMORIES ARE WORKING WITH IT:
 let myYoutubeName = "HiteshChaudhary";
 let anotherName = myYoutubeName;
-anotherName = "chaiaur";
+anotherName = "chaiaurcode";
 
 console.log(myYoutubeName);
 console.log(anotherName);
