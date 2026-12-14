@@ -11,7 +11,7 @@ const accountId = 144553;
 const email = "Madhavsharma43334@gmail.com";
 const password = "1234590";
 const city = "Jaipur";
-let accountState;
+let accountState; //UNDEFEFINED BEACUSE NOT TAKEN
 
 console.table([accountId, email, password, city, accountState]);
 
