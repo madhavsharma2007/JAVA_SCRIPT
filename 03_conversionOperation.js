@@ -12,7 +12,7 @@ console.log(typeof score2);
 
 let valueIdNumber2 = Number(score2);
 console.log(typeof valueIdNumber2);
-console.log(valueIdNumber2);// not a number this cfreate a issue even it looks like a numerical value
+console.log(valueIdNumber2);// not a number this create a issue even it looks like a numerical value
 
 //INVESTIGATION STUDY
 
