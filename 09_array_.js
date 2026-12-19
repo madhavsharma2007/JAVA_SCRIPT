@@ -73,6 +73,8 @@ console.log(Array.isArray("hitesh"))
 console.log(Array.from("Hitesh"));
 console.log(Array.from({name: "hitesh"})) // interseting
 
+
+// fo also create the array by passing the value to the .of function
 score1 = 100;
 score2 = 200;
 score3 = 300;
