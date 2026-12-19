@@ -41,8 +41,39 @@ console.log("A ", myArray);
 const myn1 = myArray.slice(1,3);
 console.log(myn1); //[1,2]
 
-//splice
+//splice remove that splice from the original array
 console.log("B ",myArray);
 const myn2 = myArray.splice(1,3);
 console.log("c ", myArray);
 console.log(myn2); //[1,2,3]
+
+//ARRAY PART TWO
+const marvel_heros = ["thor", "ironman","spiderman"]
+const dc = ["superman","flash","batman"]
+marvel_heros.push(dc);
+console.log(marvel_heros);
+
+// concat use =>  this merge the two array and create two more arrays into single individual array
+const allheros = marvel_heros.concat(dc);
+console.log(allheros);
+
+// spread operator =>  this all spead two different operators
+const all_new_heros = [...marvel_heros, ...dc]
+console.log(all_new_heros);
+
+// flat operator is used to flat the array inside array and in .flat(give depth)
+const anotherArray = [1, 2, 3, [4 , 5, 6], 7 , [8 ,9]]
+const real_array_array = anotherArray.flat(Infinity);
+console.log(real_array_array);
+
+
+console.log(Array.isArray("hitesh"))
+
+//from operator convert the values in the array elememts
+console.log(Array.from("Hitesh"));
+console.log(Array.from({name: "hitesh"})) // interseting
+
+score1 = 100;
+score2 = 200;
+score3 = 300;
+console.log(Array.of(score1,score2,score3));
