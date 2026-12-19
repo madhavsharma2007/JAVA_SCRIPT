@@ -39,3 +39,59 @@ JsUser.greeting = function(){
     console.log(`hello js user ,${this.name}`)
 };
 console.log(JsUser.greeting());
+
+// 2ND PART OF OBJECT 
+const tinderUser = new Object() //singlton object
+// const tinderUser = {}
+
+tinderUser.id ="123abc";
+tinderUser.name= "sammy";
+tinderUser.isLoggedIn= false;
+console.log(tinderUser);
+
+// OBJECT INSIDE OBJECT
+const regularUser = {
+    email: "some@gmail.com",
+    fullName : {
+        userfullName: {
+            firstName: "hitesh",
+            lastName: "choudhary",
+        }
+    }
+}
+console.log(regularUser.fullName.userfullName);
+// optinal chaining for you "?"
+
+//merging of objects {not good practice}
+const obj1 = {1: "a",2: "b"};
+const obj2 = {3: "a",4: "b"};
+const obj3 = {obj1, obj2};
+console.log(obj3)
+
+// object.assign function open up the all the two array into 
+const obj4 = {1: "a",2: "b"};
+const obj5 = {3: "a",4: "b"};
+// const obj6 = Object.assign({}, obj1, obj2);
+// console.log(obj6);
+
+//spraed way to may two object inside the single object
+const obj7 = {...obj4,...obj5};
+console.log(obj7);
+
+// way used from the database
+const users = [
+    {
+        id: 1,
+        name : madhav,
+    },
+    {
+        id: 2,
+        name : akshit,
+    },
+    {
+        id: 3,
+        name : vikrant,
+    }
+]
+
+console.log(Object.keys(tinderUser));
