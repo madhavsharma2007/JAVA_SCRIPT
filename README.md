@@ -24,6 +24,7 @@ I push to this repo **daily**: every concept I learn gets its own file, with wor
 | 08 | [08_date_and_time.js](./08_date_and_time.js) | `Date` object and working with time |
 | 09 | [09_array_.js](./09_array_.js) | Arrays and array methods |
 | 10 | [10_objects_.js](./10_objects_.js) | Objects, properties and methods |
+| 11 | [11_objects_part2_.js](./11_objects_part2_.js)| Object part-2 |
 
 > More topics get added as I progress through the course (functions, loops, DOM, async JS and more).
 
