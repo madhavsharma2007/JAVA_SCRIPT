@@ -6,3 +6,5 @@ const course = {
 }
 const {courseinstructor} = course
 console.log(courseinstructor);
+
+// while using tin the react we will use too much this concept destructuring the structure of the object
