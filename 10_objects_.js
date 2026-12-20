@@ -95,3 +95,7 @@ const users = [
 ]
 
 console.log(Object.keys(tinderUser));
+console.log(Object.values(tinderUser));
+console.log(object.entries(tinderUser));
+console.log(tinderUser.hasOwnProperty('isLoggedIn'));
+
