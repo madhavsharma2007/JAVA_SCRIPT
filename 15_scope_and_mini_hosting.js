@@ -28,14 +28,16 @@ if (true) {
 
 
 // ********************************IINTERESTING**********************************
+// this is the concept of hoisting;
 
-console.log(addone(5));
+console.log(addone(5)); //  this also giving the value
 function addone(value){
     return value + 1;
 }
 addone(5);
 
 
+// in given below we cannot call function above the function as done in the above the question
 const addTwo = function(num) {
     return num + 2;
 }
