@@ -40,5 +40,11 @@ const addtwo = (num1, num2) => {
 console.log(addtwo(3,7));
 
 // implicit return (in this you have to not to use return)
-const addthree = (num1, num2, num3) => num1 + num2 + num3;
+const addthree = (num1, num2, num3) => (num1 + num2 + num3);
 console.log(addthree(3,4,5));
+
+//to return the object this must covered with ()
+
+
+const myArray = [1,2,3,4,5,6];
+
