@@ -25,6 +25,13 @@ I push to this repo **daily**: every concept I learn gets its own file, with wor
 | 09 | [09_array_.js](./09_array_.js) | Arrays and array methods |
 | 10 | [10_objects_.js](./10_objects_.js) | Objects, properties and methods |
 | 11 | [11_objects_part2_.js](./11_objects_part2_.js)| Object part-2 |
+| 12 | [12_functions_.js](./12_functions_.js) | Functions, parameters, arguments and return values |
+| 13 | [13_function_with_objectandarray.js](./13_function_with_objectandarray.js) | Passing objects and arrays to functions, rest operator |
+| 14 | [14_global_and_local_scope.js](./14_global_and_local_scope.js) | Global, local and block scope |
+| 15 | [15_scope_and_mini_hosting.js](./15_scope_and_mini_hosting.js) | Nested scope and basics of hoisting |
+| 16 | [16_arraow_function.js](./16_arraow_function.js) | Arrow functions, `this` keyword, implicit and explicit return |
+| 17 | [17_IIFE_.js](./17_IIFE_.js) | Immediately Invoked Function Expressions (IIFE) |
+| 18 | [18_call_stack_.js](./18_call_stack_.js) | JavaScript execution context and call stack |
 
 > More topics get added as I progress through the course (functions, loops, DOM, async JS and more).
 
