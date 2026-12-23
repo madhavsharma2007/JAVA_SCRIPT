@@ -1,3 +1,5 @@
+// these are all about the functions
+
 //SHOPING CART SITUATION IN THE SHOPPING MALL
 // we will use rest operator "...". we can pass the multiple value
 
