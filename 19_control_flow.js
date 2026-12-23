@@ -23,6 +23,7 @@ if (score > 100){
 
 // < , > , <= , >= , == , != , =={evaulate} , === {check value and data type both }
 
+// PRACTICE QUESTION
 const balance = 1000
 // implicit block
 if (balance > 500) console.log("test")
@@ -36,4 +37,51 @@ if (balance < 500) {
     console.log("less than 900");
 } else{
     console.log("less than 1200");
+}
+
+// QUESTION PRACTICE
+const userLogged = true;
+const debitCard = true;
+const loggedInGoogle = false;
+const loogedfromeMail = true;
+if (userLogged && debitCard){
+    console.log(" allow to buy the course");
+}
+if (loggedInGoogle || loogedfromeMail){
+    console.log("Allowed to login in the accont ")
+}
+
+//SWITCH METHOD THIS IS ALSO US EFOR MAKING THE CHOICE OR OPTION
+// BASIC SYNTAX
+// switch (key) {
+//     case CaseValue:
+//         break;
+//     default:
+//         break;
+// }
+const month = 3;
+switch (month){
+    case 1:
+        console.log("jan");
+        break;
+    case 2:
+        console.log("feb");
+        break;
+    case 3:
+        console.log("mar");
+        break;
+    case 4:
+        console.log("apr");
+        break;
+    default:
+        console.log("default case match");
+        break;
+}
+
+// question
+const userEmail = "madhavsharma26612@gmail.com";
+if(userEmail){
+    console.log("Got User Email");
+}else {
+    console.log("Don't have user email");
 }
