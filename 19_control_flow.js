@@ -79,9 +79,29 @@ switch (month){
 }
 
 // question
-const userEmail = "madhavsharma26612@gmail.com";
+const userEmail = "madhavsharma26612@gmail.com"; // if you leave this empty but empty array is allowed
 if(userEmail){
     console.log("Got User Email");
 }else {
     console.log("Don't have user email");
 }
+/* falsy values --> 
+false, 0, -0, BigInt, "" , null , undefined , NaN*/
+
+/* truthy values -->
+true,  "0" , 'false' , " ", [], {} empty object, function() empty function
+*/
+
+// nullish Coalescing Operator (??): null defined
+let val1;
+val1 = 5 ?? 10
+val1 = null ?? 10
+val1 = undefined ?? 15
+console.log(val1);
+
+// terniary operator
+// syntax of if else statement
+// condition ? true : false
+
+const iceTeaPrice = 100;
+iceTeaPrice <= 80 ? console.log("less than 80") : console.log("more than 80");
