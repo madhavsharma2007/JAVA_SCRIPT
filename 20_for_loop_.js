@@ -28,8 +28,18 @@ for ( let index = 0 ; index <= arrayMy.length; index++){
 // Break and Continue
 for ( let index = 1; index < 20; index++){
     if ( index === 5) {
-        console.log(`Deteched 5 `);
+        console.log(`Detected 5 `);
         break
     }
     console.log(`values of the i ${index}`);
 }
+
+for ( let index = 1; index < 20; index++){
+    if ( index === 5) {
+        console.log(`Detected 5 `);
+        break
+    }
+    console.log(`values of the i ${index}`);
+}
+
+// in continue it does'nt stop the loop but it will leave that point in it but in the case of break there is total brakage of loop it will not move forward after the condoition is once full filled.
