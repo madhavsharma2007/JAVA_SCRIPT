@@ -26,3 +26,4 @@ do {
     console.log(`score is ${score}`);
     score++;
 } while (score <= 10);
+// in do while even you case is wrong but still you have to run loop once through th do while loop
