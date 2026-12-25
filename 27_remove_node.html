@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: bisque;">
+    <ul class="language">
+        <li>Javascript</li>
+    
+    </ul>
+    
+</body>
+<script>
+    //approach one
+    function addlanguage(langname){
+        const li = document.createElement('li');
+        li.innerHTML = `${langname}`;
+        document.querySelector('.language').appendChild(li)
+    }
+    addlanguage("python");
+    addlanguage("typescript");
+
+    //approach two
+    function addOptionalLanguage(langname){
+        const li = document.createElement('li');
+        li.appendChild(document.createTextNode(langname))
+        document.querySelector('.language').appendchild(li)
+    }
+    //three
+    const secondlang = document.queryselector("li:nth-child(2)")
+    const newLi = document.createElement('li');
+    newli.textContent = "Mojo"
+    secondlang.replaceWith(newLi)
+
+    //edit
+    const firstlang = document.querySelector("li:first-child")
+    first.outerHTML = '<li>Typescript</li>'
+</script>
+</html>
