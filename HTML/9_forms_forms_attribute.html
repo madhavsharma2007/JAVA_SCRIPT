@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: bisque;
+        }
+    </style>
+</head>
+<body>
+    <h1>FORM IN HTML</h1>
+
+    <!-- action tell which and where backend we have to submit it -->
+     <!-- method get and post but we preffer to post that are data encrypeted -->
+    <Form action="" method="Get"
+    accept-charset="UTF-8" autocomplete="off" enctype="">
+        <label for="">First Name</label><br>
+        <input type="text"  placeholder="first name" name="" id="fname">
+        <input type="reset" value="reset">
+        <select name="editor " id="" multiple>
+            <option value="vs code">VS CODE</option>
+            <option value="sublime">Vs code</option>
+        </select>
+
+<!-- second method -->
+        <input list="editors" name="editor">
+        <datalist id="editors">
+            <option value="vscode">VS CODE</option>
+            <option value="subline">SUBLIINE</option>
+        </datalist>
+
+        <button type="submit">Submit Your Form</button>
+    </Form>
+</body>
+</html>
