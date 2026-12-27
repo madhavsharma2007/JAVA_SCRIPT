@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    //type , timestamp , defaultPrevented
+    //target . toElement , srcElement , currentTarget
+    //clientX, clientY, screenX, screenY
+    //altKey, ctrlKey, shiftKey, keyCode
+    <script>
+        // vent valuing and event capturing
+        // apporpriate most applicable
+
+        //bubblegap --> 'false' from bottom to upward
+        //capturing mode --> 'true' from top to bottom
+        document.getElementById('owl').addEventListener('click', function(e){
+            console.log(e);
+            e.stopPropagation();
+            // e.defaultPrevented()
+        },false)
+
+
+
+
+        
+    </script>
+</body>
+</html>
