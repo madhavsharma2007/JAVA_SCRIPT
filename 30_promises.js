@@ -94,6 +94,7 @@ async function getallUsers(){
     }
 }
 getallUsers();
+
 //same upper function in .then and.catch
 fetch('https://jsonplaceholder.typicode.com/users')
 .then((response) => {
