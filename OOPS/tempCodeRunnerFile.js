@@ -1,0 +1,1 @@
+const userTwo = user("ChaiAurCode", 15, false)
