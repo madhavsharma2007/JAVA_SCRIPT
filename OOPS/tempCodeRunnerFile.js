@@ -1,19 +1,21 @@
-
-// class User {
-//   constructor(userName, email, password) {
-//     this.userName = userName;
-//     this.email = email;
-//     this.password = password;
-//   }
-
-//   encryptedPassword() {
-//     return `${this.password}abc`;
-//   }
-//   changeUseername(){
-//     return `${this.userName.toUpperCase()}`
-//   }
+class User {
+//     constructor(username){
+//         this.username = username
+//     }
+//     logme(){
+//         console.log(`username is ${this.username}`);
+//     }
+// }
+// class Teacher extends User{
+//     constructor(username, email, password){
+//         super(username)
+//         this.email = email
+//         this.password = password
+//     }
+//     addCourse(){
+//         console.log(`A new course was Added by ${this.username}`)
+//     }
 // }
 
-// const chai = new User("chai", "chai@gmail.com", "123");
-// console.log(chai.encryptedPassword()); // "123abc"
-// console.log(chai.changeUseername());//CHAI
+// const chai = new Teacher("chai", "chaiaurcode", "123");
+// console.log(chai);
