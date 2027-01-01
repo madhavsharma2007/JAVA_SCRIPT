@@ -1,3 +1,5 @@
+//HANDLING SO MANY PROPERTIESOF THE OBJECTS THIS IS ABOUT ALL THE THINGS;
+
 // const descripter = Object.getOwnPropertyDescriptor(Math, "PI");
 
 // console.log(descripter);
