@@ -1,14 +1,30 @@
 # 🟨 JavaScript, HTML & TypeScript Learning Journey
 
-Practice code and revision notes from my web development learning, following the **JavaScript series by [Chai aur Code](https://www.youtube.com/@chaiaurcode)** — now expanding to include **HTML practice** (for DOM and browser fundamentals) and **TypeScript** (coming next).
+Practice code and revision notes from my web development learning, following the **JavaScript series by [Chai aur Code](https://www.youtube.com/@chaiaurcode)** — now covering **core JavaScript**, **DOM & events**, **async JS & APIs**, **object-oriented JavaScript (OOP)**, and **HTML fundamentals**, with **TypeScript** coming next.
 
 I push to this repo **daily**: every concept I learn gets its own file, with working code and comments I can use for quick revision later.
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![OOP](https://img.shields.io/badge/OOP-Prototypes%20%26%20Classes-orange)
+![Async JS](https://img.shields.io/badge/Async-Promises%20%26%20Fetch-purple)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Upcoming-3178C6?logo=typescript&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Learning%20in%20Progress-brightgreen)
 ![Commits](https://img.shields.io/badge/Updated-Daily-blue)
+
+---
+
+## 🗂️ Repository Structure
+
+```text
+JAVA_SCRIPT/
+├── 01_variables.js ... 23_filter_map_reduce.js   # Core JS, scope, control flow, loops & HOFs
+├── 24_DOM_.js ... 28_eventhtml.html              # DOM manipulation & events
+├── 29_ASYNC_.html ... 31_fetch_.js               # Async JS, Promises & Fetch API
+├── ADvance_one/                                  # API requests (XMLHttpRequest)
+├── HTML/                                         # Dedicated HTML5 fundamentals practice
+└── OOPS/                                         # Object-Oriented JS, prototypes & classes
+```
 
 ---
 
@@ -47,24 +63,64 @@ I push to this repo **daily**: every concept I learn gets its own file, with wor
 | 22 | [22_high_order_loops.js](./22_high_order_loops.js) | `for...of`, `Map`, `for...in`, and `forEach` (with arrow functions and arrays of objects) |
 | 23 | [23_filter_map_reduce.js](./23_filter_map_reduce.js) | `filter`, `map`, method chaining, and `reduce` (books and shopping cart examples) |
 
-### DOM & HTML Practice (24–25)
+### DOM, Events & Async JavaScript (24–31)
 
 | # | File | Topic |
 |---|------|-------|
-| 24 | [24_DOM_.js](./24_DOM_.js) | DOM manipulation (in progress) |
-| 25 | [25_HTML.html](./25_HTML.html) | HTML practice page for DOM tree structure (`window` → `document` → `html` → `head`/`body`), headings, ordered lists, and notes on `innerText`, `textContent`, and `innerHTML` |
+| 24 | [24_DOM_.js](./24_DOM_.js) | DOM manipulation intro notes |
+| 25 | [25_HTML.html](./25_HTML.html) | Traversing the DOM (`querySelector`, `children`, `firstElementChild`, `lastElementChild`, `childNodes`), DOM tree notes, and `innerText` / `textContent` / `innerHTML` |
+| 26 | [26_html_nodes.html](./26_html_nodes.html) | Creating DOM nodes dynamically (`createElement`, `setAttribute`, inline styles, `createTextNode`, `appendChild`) |
+| 27 | [27_remove_node.html](./27_remove_node.html) | Adding, editing, and replacing list items (`innerHTML`, `createTextNode`, `replaceWith`, `outerHTML`) |
+| 28 | [28_eventhtml.html](./28_eventhtml.html) | Event object properties, event bubbling vs capturing, and `stopPropagation()` |
+| 29 | [29_ASYNC_.html](./29_ASYNC_.html) | Synchronous single-threaded JS, execution context, and blocking vs non-blocking code notes |
+| 30 | [30_promises.js](./30_promises.js) | Promises (`.then()`, `.catch()`, `.finally()`, chaining), `async`/`await` with `try`/`catch`, and `fetch()` with JSONPlaceholder |
+| 31 | [31_fetch_.js](./31_fetch_.js) | Notes and template for the Fetch API (`fetch`, `response.json()`, error handling) |
+
+### Advanced JavaScript — API Requests (`ADvance_one/`)
+
+| File | Topic |
+|------|-------|
+| [ADvance_one/APIrequest.html](./ADvance_one/APIrequest.html) | Making asynchronous HTTP requests using `XMLHttpRequest` (`open`, `onreadystatechange`, `readyState`, `JSON.parse`, `send`) |
+
+### Object-Oriented JavaScript (`OOPS/`)
+
+| File | Topic |
+|------|-------|
+| [OOPS/notes.md](./OOPS/notes.md) | OOP overview notes — prototype-oriented JS, object literals, constructors, prototypes, classes, instances, and the 4 pillars |
+| [OOPS/oop.js](./OOPS/oop.js) | Object literals, `this` keyword, constructor functions, and the `new` keyword |
+| [OOPS/object.js](./OOPS/object.js) | Functions as objects, `prototype` methods, and the 4 steps behind `new` |
+| [OOPS/prototype.js](./OOPS/prototype.js) | Extending `Object`, `Array`, and `String` prototypes (`trueLength`), plus inheritance with `__proto__` and `Object.setPrototypeOf` |
+| [OOPS/call.js](./OOPS/call.js) | Passing execution context between functions using `.call(this, ...)` |
+| [OOPS/myClasses.js](./OOPS/myClasses.js) | ES6 `class` syntax, prototype-based equivalent, inheritance (`extends`, `super`), and methods |
+| [OOPS/bind.html](./OOPS/bind.html) | Preserving `this` context with `bind` inside a class-based DOM click listener |
+| [OOPS/mathpi.js](./OOPS/mathpi.js) | Property descriptors (`Object.getOwnPropertyDescriptor`, `getOwnPropertyDescriptors`, `Object.defineProperty`) with `Math.PI` and object iteration |
+| [OOPS/getter_setter.js](./OOPS/getter_setter.js) | Getters and setters using ES6 `class`, `Object.defineProperty`, and object literal syntax |
+
+### HTML Practice (`HTML/`)
+
+| # | File | Topic |
+|---|------|-------|
+| 01 | [HTML/1_index.html](./HTML/1_index.html) | Boilerplate, metadata, headings (`h1`–`h6`), `<hr>`, anchor tags, paragraphs, `<br>`, and `<pre>` |
+| 02 | [HTML/2_index.html](./HTML/2_index.html) | Text formatting (`<strong>`, `<i>`, `<small>`, `<sub>`, `<mark>`), comments, inline styling, and color notes |
+| 03 | [HTML/3_link_tags.html](./HTML/3_link_tags.html) | Anchor links (`target="_blank"`), images (`<img>`, `width`, `alt`), and embedded `<style>` |
+| 04 | [HTML/4_index_tables.html](./HTML/4_index_tables.html) | HTML tables (`<table>`, `<tr>`, `<th>`, `<td>`) with collapsed borders and padding |
+| 05 | [HTML/5_INLINEANDBLOCK ELEMENTS.html](./HTML/5_INLINEANDBLOCK%20ELEMENTS.html) | Unordered (`<ul>`), ordered (`<ol type="I">`), and description (`<dl>`, `<dt>`, `<dd>`) lists, plus block vs inline notes |
+| 06 | [HTML/6_id_and_iframe.html](./HTML/6_id_and_iframe.html) | Classes (`.`), IDs (`#`), tables, and notes on `<iframe>` security |
+| 07 | [HTML/7_head_section.html](./HTML/7_head_section.html) | `<head>` metadata (`charset`, `viewport`, `keywords`, `description`, `http-equiv`) and external `<link>` stylesheets |
+| 08 | [HTML/8_html_semantic.html](./HTML/8_html_semantic.html) | Semantic & code tags (`<code>`, `<kbd>`, `<samp>`, `<var>`, `<header>`, `<nav>`, `<section>`, `<article>`, `<aside>`, `<footer>`, `<details>`, `<summary>`) |
+| 09 | [HTML/9_forms_forms_attribute.html](./HTML/9_forms_forms_attribute.html) | HTML forms, attributes (`action`, `method`, `accept-charset`, `autocomplete`, `enctype`), inputs, `<select>`, `<datalist>`, reset & submit |
 
 ---
 
-## 🌐 HTML Practice & Roadmap
-
-Alongside JavaScript, this repository is expanding to cover practical **HTML** and **TypeScript**:
+## 🗺️ Learning Roadmap
 
 - [x] Core JavaScript fundamentals (variables, data types, strings, numbers, dates, arrays, objects)
 - [x] Functions, scope, hoisting, arrow functions, IIFE, and call stack
 - [x] Control flow, loops, `for...of`/`for...in`/`forEach`, and `filter`/`map`/`reduce`
-- [ ] **DOM & HTML Practice** — semantic HTML structure, elements, forms, DOM selectors, event handling, and interactive pages *(started in [25_HTML.html](./25_HTML.html))*
-- [ ] **Async JavaScript** — callbacks, promises, `async`/`await`, and Fetch API
+- [x] **DOM & Events** — traversing, creating, editing/replacing nodes, and event propagation (`24`–`28`)
+- [x] **HTML Fundamentals** — structure, formatting, links, tables, lists, classes/IDs, `<head>`, semantic tags, and forms (`HTML/`)
+- [x] **Async JavaScript & APIs** — sync vs async concepts, `XMLHttpRequest`, Promises, `async`/`await`, and `fetch` (`29`–`31`, `ADvance_one/`)
+- [x] **Object-Oriented JavaScript** — constructors, prototypes, `.call()`, ES6 classes, `bind`, property descriptors, and getters/setters (`OOPS/`)
 - [ ] **TypeScript** — basic types, type annotations, interfaces, unions/generics, narrowing, and migrating JS exercises to `.ts` *(planned — coming soon)*
 
 ---
@@ -76,11 +132,13 @@ Alongside JavaScript, this repository is expanding to cover practical **HTML** a
    git clone https://github.com/madhavsharma2007/JAVA_SCRIPT.git
    cd JAVA_SCRIPT
    ```
-2. **JavaScript files** — make sure [Node.js](https://nodejs.org/) is installed, then run:
+2. **JavaScript files** — make sure [Node.js](https://nodejs.org/) is installed, then run any `.js` file:
    ```bash
    node 01_variables.js
+   node 30_promises.js
+   node OOPS/prototype.js
    ```
-3. **HTML files** — open `25_HTML.html` directly in your browser or use the **Live Server** extension in VS Code to inspect the DOM in DevTools.
+3. **HTML files** — open files in `HTML/`, `25_HTML.html`–`29_ASYNC_.html`, `ADvance_one/APIrequest.html`, or `OOPS/bind.html` directly in your browser (or via the **Live Server** extension in VS Code) and inspect the output in DevTools.
 4. **TypeScript files** *(once added)* — install TypeScript or run with `tsx`:
    ```bash
    npm install -g typescript
@@ -93,17 +151,17 @@ You can also run JS files directly in VS Code using the **Code Runner** extensio
 
 ## 🎯 Goals
 
-- Build a strong foundation in core JavaScript, HTML, and DOM manipulation
+- Build a strong foundation in core JavaScript, HTML, DOM manipulation, async JS, and OOP
 - Transition smoothly into **TypeScript** for safer, strongly typed code
 - Keep a consistent daily learning streak
 - Maintain clean notes I can revise before interviews and projects
-- Move from fundamentals to async JavaScript, TypeScript, and React/Next.js
+- Move from fundamentals to TypeScript and React/Next.js
 
 ---
 
 ## 🛠️ Tech and Tools
 
-- **Languages:** JavaScript, HTML *(TypeScript upcoming)*
+- **Languages:** JavaScript, HTML5 *(TypeScript upcoming)*
 - **Runtime:** Node.js & Browser DevTools
 - **Editor:** VS Code (Code Runner, Live Server)
 - **Version control:** Git and GitHub
@@ -112,7 +170,7 @@ You can also run JS files directly in VS Code using the **Code Runner** extensio
 
 ## 🙏 Credits
 
-JavaScript course by **Hitesh Choudhary** on the [Chai aur Code](https://www.youtube.com/@chaiaurcode) YouTube channel. All code here is my own practice and notes while learning.
+JavaScript & HTML tutorials by **Hitesh Choudhary** on the [Chai aur Code](https://www.youtube.com/@chaiaurcode) YouTube channel. All code here is my own practice and notes while learning.
 
 ---
 
