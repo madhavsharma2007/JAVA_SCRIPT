@@ -16,7 +16,7 @@ function CreateUser(userName, score){
 }
 
 CreateUser.prototype.increment = function(){
-    score++
+    this.score++
 }
 CreateUser.prototype.printMe = function(){
     console.log(`your score is ${this.score}`)

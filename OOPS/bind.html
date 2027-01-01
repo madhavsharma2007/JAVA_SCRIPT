@@ -15,8 +15,7 @@
             this.library = "React";
             this.server = "https://LocalHost:3000"
             //requirement
-            document.querySelector('button').addEventListener('click', this.handleClick)
-            bind(this)
+            document.querySelector('button').addEventListener('click', this.handleClick.bind(this))
         }
         handleClick(){
             console.log("button clicked");

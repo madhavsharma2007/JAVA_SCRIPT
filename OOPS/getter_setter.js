@@ -48,6 +48,6 @@ const user = {
         return this._email.toUpperCase()
     },
     set email(value){
-        thid._email = value
+        this._email = value
     }
 }

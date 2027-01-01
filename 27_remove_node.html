@@ -26,16 +26,16 @@
     function addOptionalLanguage(langname){
         const li = document.createElement('li');
         li.appendChild(document.createTextNode(langname))
-        document.querySelector('.language').appendchild(li)
+        document.querySelector('.language').appendChild(li)
     }
     //three
-    const secondlang = document.queryselector("li:nth-child(2)")
+    const secondlang = document.querySelector("li:nth-child(2)")
     const newLi = document.createElement('li');
-    newli.textContent = "Mojo"
+    newLi.textContent = "Mojo"
     secondlang.replaceWith(newLi)
 
     //edit
     const firstlang = document.querySelector("li:first-child")
-    first.outerHTML = '<li>Typescript</li>'
+    firstlang.outerHTML = '<li>Typescript</li>'
 </script>
 </html>
